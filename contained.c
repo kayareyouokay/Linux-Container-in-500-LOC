@@ -26,6 +26,12 @@
 #include <sys/wait.h>
 #include <linux/capability.h>
 #include <linux/limits.h>
+#include <arpa/inet.h>
+#include <net/if.h>
+#include <linux/netlink.h>
+#include <linux/rtnetlink.h>
+#include <linux/if_link.h>
+#include <linux/veth.h>
 
 struct child_config {
 	int argc;
@@ -43,6 +49,8 @@ struct child_config {
 <<syscalls>>
 
 <<resources>>
+
+<<networking>>
 
 <<child>>
 
